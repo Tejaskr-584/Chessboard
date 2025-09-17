@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body,html{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: rgb(190, 60, 21);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    height: 500px;
+    width: 500px;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    box-shadow: 0px 0px 50px 30px yellow;
+}
+.white{
+    background-color: white;
+}
+.black{
+    background-color: black;
+}
